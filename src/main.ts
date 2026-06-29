@@ -5,7 +5,9 @@
 //import './topics/03-functions'
 //import './topics/04-homework'
 //import './topics/05-basic-destructuring'
-import './topics/06-function-destructure'
+//import './topics/06-function-destructure'
+//import './topics/07-import-export'
+import './topics/08-classes'
 const app = document.querySelector<HTMLDivElement>('#app')!;
 
 app.innerHTML = 'Hola Mundo';

@@ -1,9 +1,9 @@
 //destructuracion de funciones/argumentos
-interface  Product{
+ export interface  Product{
   description:string,
   price:number  
 }
-interface TaxCalculationOptions{
+ export interface TaxCalculationOptions{
     tax:number,
     products:Product[];
 }
@@ -21,7 +21,7 @@ const shoppingCart=[phone,tablet];
 const taxi=0.15;
 
 
-function taxCalculation(options:TaxCalculationOptions):number[]{//[number,number]
+ export function taxCalculation(options:TaxCalculationOptions):number[]{//[number,number]
 //function taxCalculation({tax, products}:TaxCalculationOptions):number[]{//[number,number]
 let total=0;
 //des
@@ -44,7 +44,6 @@ const [total,tx] =taxCalculation({
     products:shoppingCart,
     tax:taxi
 });
-
-console.log('Total',total, 'Tax', tx)
+//console.log('Total',total, 'Tax', tx)
 export{};
 //aplicar en loa rgumentos de la funcion, dentro y en el resultado 
